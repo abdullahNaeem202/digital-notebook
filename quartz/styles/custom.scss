@@ -1,3 +1,20 @@
 @use "./base.scss";
 
 // put your custom CSS here!
+[saved-theme="dark"] img {
+  filter: brightness(0.7) contrast(1.15);
+  transition: filter 0.2s ease;
+}
+
+[saved-theme="dark"] img:hover {
+  filter: brightness(1) contrast(1);
+}
+
+article img {
+  display: block;
+  width: 100%;
+  max-width: 600px; 
+  height: auto;
+  margin: 1.5rem auto; 
+  border-radius: 7px;  
+}
