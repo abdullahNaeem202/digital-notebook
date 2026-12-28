@@ -1,5 +1,5 @@
 ---
-"title:": Gravity Inversion with simPEG
+"title:": simPEG Inversion
 ---
 # simPEG All Notes
 
