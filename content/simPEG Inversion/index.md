@@ -15,7 +15,7 @@ The **three** relevant simPEG tutorial notebooks are linked as follows (all note
 
 ## Scope
 
-This section contains all my notes I write as I learn and make progress on this project. My goal here is to learn how to implement AI into my daily work and learn something new in Geophysics. 
+This section contains all my notes I write as I learn and make progress on this project. My goal here is to learn how to implement AI into my daily work and learn something new in Geophysics and AI
 
 ## Notes
 
